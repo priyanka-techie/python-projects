@@ -1,0 +1,3 @@
+Priyanka is a B.Tech IT graduate.
+She has experience in Python, SQL, Git and PowerBI.
+She has taught students and worked on Python projects.

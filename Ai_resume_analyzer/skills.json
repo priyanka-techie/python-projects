@@ -1,0 +1,10 @@
+{
+  "Python_developer": {
+    "required": ["python","oop","sql","git"],
+    "good_to_have": ["flask","django","api"]
+  },
+   "data_analyst": {
+    "required": ["python","sql","excel"],
+    "good_to_have": ["powerbi","statistics","pandas"]
+  }
+} 

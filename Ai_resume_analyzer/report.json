@@ -1,0 +1,16 @@
+{
+    "match_score": 75,
+    "matched_required": [
+        "sql",
+        "python",
+        "git"
+    ],
+    "missing_required": [
+        "oop"
+    ],
+    "matched_good_to_have": [],
+    "resume_suggestions": [
+        "Consider adding or improving experience with 'oop' in your resume.",
+        "Use clear bullet points and include projects related to the job role."
+    ]
+}
