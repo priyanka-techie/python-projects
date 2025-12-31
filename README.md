@@ -8,7 +8,7 @@ This repository contains a curated collection of real-world, practical Python pr
 This repository is dedicated to project-based learning and implementation, separate from basic practice codes.
 All projects are structured professionally, documented clearly, and designed to reflect industry-relevant skills.
 
-# Key focus areas:
+# Key focus areas
 
 -Problem solving with Python
 
@@ -20,7 +20,7 @@ All projects are structured professionally, documented clearly, and designed to 
 
 -Practical use of Python libraries
 
- # Projects Included:
+ # Projects Included
 
 🔹 AI Skill Analyzer
 
@@ -52,7 +52,7 @@ File & report generation
 
 This project demonstrates the combined use of multiple Python libraries in a single real-world application.
 
-# Technologies & Libraries Used:
+# Technologies & Libraries Used
 
 -Python
 
